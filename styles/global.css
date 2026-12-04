@@ -1,0 +1,26 @@
+/* ----------RESET---------- */
+*{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-brand: #4D6F55;
+    --color-foreground: #FDFAF2;
+    --color-black: #1C1C1C;
+
+    --font-size-h1: 64px;
+    --font-size-h2: 35px;
+    --font-size-h3: 30px;
+    --font-size-h4: 25px;
+    --font-size-h5: 20px;
+    --font-size-body: 16PX;
+
+    --font-title: "Rye", sans-serif;
+    --font-body: "Inter", sans-serif;
+
+}
