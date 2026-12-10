@@ -1,0 +1,38 @@
+@import url(global.css);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color-foreground);
+    height: 82px;
+}
+
+.header-navigation{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    text-decoration: none;
+}
+
+.search-container{
+    display: flex;
+    align-items: center;
+    gap: 41px;
+}
+
+.search-bar{
+    background-color: #F7F4EC;
+    border: 2px solid var(--color-brand);
+    border-radius: 99px;
+}
+
