@@ -3,32 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Magari Pizzaria</title>
+    <title>Magari Pizzaria - Home</title>
     <link rel="stylesheet" href="styles/style.css" />
   </head>
   <body>
     <header>
-      <div class="search-container">
-        <img src="/assets/images/search-icon.svg" alt="" />
-        <input type="text" class="search-bar" />
-      </div>
-      <nav>
-        <div>
-          <ul class="header-navigation">
-            <li><a href="">Home</a></li>
-            <li><a href="">Quem Somos</a></li>
-            <li><a href="">Cardápio</a></li>
-          </ul>
-        </div>
-      </nav>
-
-      <div>
-        <button>
-          <i class="fa-regular fa-magnifying-glass" style="color: #1f3252"></i>
+      <form class="search-container">
+        <button class="search-button">
+          <img src="assets/images/search-icon.svg" alt="Icone de Lupa" />
         </button>
-
-        <button></button>
-      </div>
+        <input type="text" class="search-bar" />
+      </form>
+      <nav>
+        <ul class="header-navigation">
+          <li><a href="" class="active">Home</a></li>
+          <li><a href="">Quem Somos</a></li>
+          <li><a href="">Cardápio</a></li>
+        </ul>
+      </nav>
     </header>
+    <main>
+      <section class="about-us">
+        <img src="assets/images/magari-logo.svg" alt="" />
+        <div class="about-content">
+          <h1>MAGARI PIZZERIA</h1>
+          <h2>UM POUQUINHO DA NOSSA HISTÓRIA</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Numquam obcaecati tenetur enim? Voluptatibus quod nostrum iste nulla ratione, itaque quae aliquid doloremque esse vel, quo pariatur quam. Dolor, placeat quas.
+            Soluta numquam repellendus totam itaque at nobis provident fugiat quasi quis consequuntur maiores perspiciatis officiis, ipsa facere neque tempore nihil cupiditate debitis ipsam voluptatibus eum error corrupti velit ad. Ipsum?
+          </p>
+          <div class="about-buttons">
+            <a href="" class="btn">Fazer Reserva</a>
+            <a href="" class="btn">Realizar Pedido</a>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
