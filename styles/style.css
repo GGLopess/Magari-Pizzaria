@@ -1,5 +1,8 @@
-@import url(global.css);
-@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rye&display=swap");
+@import url(/styles/global.css);
+
+body {
+  color: var(--color-foreground);
+}
 
 header {
   display: grid;
@@ -69,7 +72,7 @@ header {
   color: #ffffff;
   width: 100%;
   box-sizing: border-box;
-  background-image: url(/Magari-Pizzaria/assets/images/bricks-background.svg);
+  background-image: url(/assets/images/bricks-background.svg);
   background-position: center;
 }
 
@@ -124,4 +127,40 @@ h2 {
   font-size: 16px;
 }
 
+.menu-container {
+  background-color: var(--color-foreground);
+}
 
+.menu-text {
+  justify-self: start;
+  padding-left: 41px;
+}
+
+.menu-text h3 {
+  color: var(--color-secondary);
+  font-size: var(--font-size-h3);
+  font-family: var(--font-body);
+  font-weight: 400;
+}
+
+.menu-text p {
+  font-family: var(--font-body);
+  color: var(--color-brand);
+}
+
+.menu-content {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 20px;
+}
+
+.menu-content p{
+  color: var(--color-brand);
+}
+
+.menu-items{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
